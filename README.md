@@ -1,28 +1,74 @@
-# Verdantia Fullstack v9.7.1 — Blueprints fixed
+# VERDANTIA — AI Powered Afforestation Strategy Planner
 
-✅ Blueprints package included (auth/recommendation/compliance/gamification)  
-✅ Login + Register + Role selector wired to MongoDB  
-✅ User & Government dashboards connected to API
+A fullstack web platform built to support intelligent afforestation planning using role-based dashboards and data-driven recommendations.
 
-## Run
-Backend
-```
+---
+
+## 🚀 Tech Stack
+
+### Backend
+- Python
+- Flask
+- MongoDB
+- JWT Authentication
+
+### Frontend
+- React
+- Vite
+- React Router
+- Leaflet (map integration)
+
+---
+
+## ✨ Features
+
+- 🔐 Role-based Login (User / Government)
+- 📊 Interactive Dashboards
+- 🌱 Afforestation Strategy Planning
+- 🗺️ Map Integration
+- 🧠 Modular Blueprint Architecture
+- 🔄 Backend-Frontend API Integration
+
+---
+
+## 🛠 Installation & Setup
+
+### 1️⃣ Backend
 cd backend
-python -m venv .venv && . .venv\Scripts\activate   # Windows (macOS/Linux: source .venv/bin/activate)
+venv\Scripts\activate # Windows
 pip install -r requirements.txt
-copy .env.example .env
 python seed.py
 python app.py
-```
 
-Frontend
-```
+Backend runs at:
+http://localhost:5000
+
+
+---
+
+### 2️⃣ Frontend
+
+
 cd frontend
 npm install
-# echo VITE_API_BASE=http://localhost:5000 > .env   (if needed)
 npm run dev
-```
 
-Accounts:
-- user1 / user123
-- gov1 / gov123
+
+Frontend runs at:
+http://localhost:5173
+
+
+---
+
+
+## 📌 Notes
+
+- Make sure MongoDB is installed and running locally.
+- Environment variables are configured in `.env` files.
+- This is a development setup configuration.
+
+---
+
+## 👩‍💻 Author
+
+Rashmi Apagundi
